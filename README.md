@@ -4,7 +4,7 @@
 
 This module attends to avoid losing Bluetooth pairings after reboot or airplane mode switch on rooted Samsung devices.
 
-It patches on the fly the bluetooth library and should support most of Samsung devices on Android Nougat, Oreo, Pie, 10, 11, 12, 13, 14, 15 and 16.
+It patches on the fly the bluetooth library and should support most of Samsung devices on Android Nougat, Oreo, Pie, 10, 11, 12, 13, 14, 15, 16 and 17.
 
 > [!WARNING]
 > This patch is **NOT** applicable with an AOSP ROM, only Samsung stock/based.
@@ -14,7 +14,7 @@ It patches on the fly the bluetooth library and should support most of Samsung d
 Due to limitations in Magisk, a manual step is required to fix pairing issues with Galaxy Watch devices. After installing the Magisk module, use a command line (like Terminal Emulator or Termux) to run the following commands, then reboot:
 
 > [!CAUTION]
-> Starting from the S21 series you can **NOT** use these commands (or you have to be SURE your vendor partition isn't read only or full) and must instead use the zip bellow to flash using TWRP. The commands below **could brick your device!**
+> Starting from the S21 series you can **NOT** use these commands (or you have to be SURE your vendor partition isn't read only or full). The commands below **could brick your device!**
 
 ```bash
 $ su
@@ -23,11 +23,6 @@ $ for i in `grep -lr 'security.wsm' /vendor/etc/vintf`; do [ ! -z $i ] && sed -i
 $ mount -o remount,ro /vendor
 ```
 
-Alternatively with Android 12L and below, instead of installing the Magisk module and running the commands, flash the zip file from [this Github repo releases](https://github.com/3arthur6/BluetoothLibraryPatcher/releases) (BluetoothLibraryPatcher_twrp_X.X.X.zip) meant for TWRP recovery.
-
-Another new and easier alternative is to use [Magisk Delta fork](https://huskydg.github.io/magisk-files/).
-With this version of magisk no additional steps are required. Just install the module and enjoy.
-
 ## Credits
 
 - @topjohnwu for magisk
@@ -35,13 +30,17 @@ With this version of magisk no additional steps are required. Just install the m
 
 ## Source code
 
-[Github](https://github.com/3arthur6/BluetoothLibraryPatcher)
+[Github](https://github.com/waifucon/BluetoothLibraryPatcher)
 
 ## Support
 
 [XDA](https://forum.xda-developers.com/galaxy-note-9/development/zip-libbluetooth-patcher-fix-losing-t4017735)
 
 ## Changelog
+
+### v3.0.0
+
+- Add A17 support
 
 ### v2.9.2
 
