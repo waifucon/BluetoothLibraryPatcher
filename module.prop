@@ -1,7 +1,7 @@
 id=BluetoothLibraryPatcher
 name=Bluetooth Library Patcher
-version=v2.9.2
-versionCode=292
+version=v3.0.0
+versionCode=300
 author=3arthur6
 description=Magisk/KernelSU module preventing loss of bluetooth pairings after reboot or airplane mode switch on rooted samsung devices.
-updateJson=https://raw.githubusercontent.com/3arthur6/BluetoothLibraryPatcher/master/update.json
+updateJson=https://raw.githubusercontent.com/waifucon/BluetoothLibraryPatcher/master/update.json
